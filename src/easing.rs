@@ -1,5 +1,5 @@
 use crate::Easing;
-use ::std::f64::consts::PI;
+use std::f64::consts::PI;
 
 const C1: f64 = 1.70158;
 const C2: f64 = C1 * 1.525;

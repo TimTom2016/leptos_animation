@@ -10,5 +10,5 @@ license = "WTFPL"
 readme = "README.md"
 
 [dependencies]
-leptos = "0.7"
+leptos = "0.8"
 instant = { version = "0.1", features = ["wasm-bindgen"] }
